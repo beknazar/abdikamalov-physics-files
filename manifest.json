@@ -7,7 +7,7 @@
     "source_pdf_count": 138,
     "converted_pdf_count": 46,
     "converted_pages": 1512,
-    "conversion": "LibreOfficeDev 26.8.0.0.alpha0; image downsampling disabled; original PPTX files retained separately."
+    "conversion": "LibreOfficeDev 26.8.0.0.alpha0; image downsampling disabled; 1512 slide pages verified. The embedded video poster in atom-phys/20.pdf page 16 is preserved; video playback remains in the original PPTX."
   },
   "documents": [
     {
@@ -1085,10 +1085,14 @@
       "source_url": "https://github.com/beknazar/abdikamalov-website/releases/download/physics-2026-12-13/atom-phys--20.pptx",
       "view_file": "atom-phys/20.pdf",
       "view_url": "https://beknazar.github.io/abdikamalov-physics-files/atom-phys/20.pdf",
-      "view_size": 5856971,
-      "view_sha256": "3df20f8066224c2e56fae86012dc64a330d90fb33e69884b5e7b1aedb4268ecc",
+      "view_size": 8626177,
+      "view_sha256": "32c5b3061d34033ec346f5bd7ec239d366311f86fa8ebbd3a66ae2d5a199a1df",
       "view_kind": "converted",
-      "view_pages": 54
+      "view_pages": 54,
+      "view_note": {
+        "en": "Video is available in the original PPTX.",
+        "ru": "Видео доступно в оригинале PPTX."
+      }
     },
     {
       "source_file": "atom-phys/21.pptx",
